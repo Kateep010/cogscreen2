@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d1726">
 <title>螢火蟲夜行｜時機與記憶小遊戲</title>
-<meta name="description" content="約 3 分鐘的小遊戲：先看準時機讓螢火蟲穿過樹枝缺口，再陪牠一路回家記東西、找零錢、看時鐘。研究用途，不應作為診斷依據。">
+<meta name="description" content="慢慢玩的小遊戲：先看準時機讓螢火蟲穿過樹枝缺口，再陪牠一路回家記東西、找零錢、看時鐘。研究用途，不應作為診斷依據。">
 <style>
 :root{--night:#0d1726;--panel:#14233a;--line:#2a3d5c;--ink:#eef3ea;--muted:#a9b6c6;--glow:#e8f46a;--warn:#f5a524;--bad:#f0655a;--ok:#7fd68a;color-scheme:dark}
 *{box-sizing:border-box}
@@ -57,9 +57,9 @@ button.primary{background:var(--glow);border-color:var(--glow);color:#1a2410;fon
 .big{font-size:26px;font-weight:700;border-radius:16px;padding:16px 14px;min-height:68px;border:2px solid var(--line);background:var(--night)}
 .big.sel{border-color:var(--glow);background:rgba(232,244,106,.18)}
 .big.right{border-color:var(--ok);background:rgba(127,214,138,.22)}
-.big.wrong{border-color:var(--bad);background:rgba(240,101,90,.22)}
-.big{position:relative}.big.right::after,.big.wrong::after{position:absolute;top:-10px;right:-6px;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#0d1726}
-.big.right::after{content:'✓';background:var(--ok)}.big.wrong::after{content:'✗';background:var(--bad);color:#fff}
+.big.wrong{border-color:var(--glow)}
+.big{position:relative}.big.right::after{position:absolute;top:-10px;right:-6px;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#0d1726}
+.big.right::after{content:'✓';background:var(--ok)}
 .seq button.right::after{content:'✓';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;color:#0d1726;background:var(--ok);border-radius:50%}
 .qcard .hint{font-size:22px;color:var(--glow);font-weight:700}
 .big:disabled{opacity:.75;cursor:default}
@@ -71,7 +71,7 @@ button.primary{background:var(--glow);border-color:var(--glow);color:#1a2410;fon
 .bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--glow);width:0}
 .seq{position:relative;width:100%;aspect-ratio:1;border-radius:16px;background:rgba(13,23,38,.6);border:1px solid var(--line)}
 .seq button{position:absolute;width:66px;height:66px;border-radius:50%;padding:0;font-size:28px;font-weight:800;transform:translate(-50%,-50%);background:var(--glow);color:#1a2410;border:3px solid #fff3}
-.seq button.right{background:var(--ok)}.seq button.wrong{background:var(--bad)}
+.seq button.right{background:var(--ok)}.seq button.wrong{opacity:.55}
 .clockgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.clockgrid button{padding:10px}.clockgrid svg{width:100%;height:auto;display:block}
 .tablewrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:14px}
@@ -98,7 +98,7 @@ svg{width:100%;height:auto;display:block}
   <header style="display:flex;flex-direction:column;gap:8px">
     <h1>螢火蟲夜行<span>.</span></h1>
     <p class="note">研究用途，不應作為診斷依據，詳情請洽專業人員</p>
-    <p class="lede">陪螢火蟲回家，<span class="hl">約 3 分鐘</span>。</p>
+    <p class="lede">陪螢火蟲回家，<span class="hl">慢慢來，不比快</span>。</p>
   </header>
   <div class="panel">
     <h3>第一段　穿過樹枝</h3>
@@ -132,7 +132,7 @@ svg{width:100%;height:auto;display:block}
   </form>
     <button class="primary" type="submit" form="form" id="btnStart" style="width:100%;font-size:26px;padding:16px 20px">▶ 開始練習</button>
   <details class="warnbox"><summary><b>研究說明（施測者參考）</b></summary>
-    <p class="note" style="margin-top:8px;color:var(--ink)">穿樹枝以時間誤差（毫秒）為主要指標，缺口越快、開口越小分數越高，有雲題分數 10 倍；目前沒有常模，只列原始數據。回家六關的分數與判讀門檻參考常見篩檢量表配分設計，尚未經臨床驗證，只能看趨勢。每個人的題目與順序相同。手機與螢幕延遲會影響結果，比較時請用同一台裝置。作答結果會保存在這台裝置，並寫入研究用的「腦健康快篩紀錄」試算表（只含代號、年齡、教育程度與作答數據，不含姓名）。</p>
+    <p class="note" style="margin-top:8px;color:var(--ink)">穿樹枝以時間誤差（毫秒）為主要指標，缺口越快、開口越小分數越高，有雲題分數 10 倍；目前沒有常模，只列原始數據。回家六關的分數與判讀門檻參考常見篩檢量表配分設計，尚未經臨床驗證，只能看趨勢。每個人的題目與順序相同。手機與螢幕延遲會影響結果，比較時請用同一台裝置。作答結果會保存在這台裝置，並寫入研究用的「腦健康快篩紀錄」試算表（只含代號、年齡、教育程度與作答數據，不含姓名）。中途離開時，已完成的部分也會存下，標記「未完成」，不做判讀。</p>
   </details>
   <div class="btns" id="introBtns"></div>
 </section>
@@ -326,7 +326,8 @@ function tick(now){
 }
 function endTrial(now){
   const t=S.cur;
-  if(S.phase==='practice'){ $('#fb').textContent=t.status==='miss'?(SOFT?'這次沒按到，沒關係':'沒有按到喔'):t.status==='premature'?(SOFT?'這次早了一點':'太早按了'):(Math.abs(t.err)<=tolOf(t)?'穿過去了！':(SOFT?'這次差一點':'撞到樹枝了！'))+(t.err<0?`（早了 ${Math.round(-t.err)} 毫秒）`:`（晚了 ${Math.round(t.err)} 毫秒）`); S.fbUntil=now+t.iti+500; Voice.say($('#fb').textContent.replace(/（.*?）/,'')); }
+  if(S.phase==='practice'){ const early=t.status==='premature'||t.err<0; $('#fb').textContent=t.status==='miss'?'沒關係，下次點一下畫面':t.status==='ok'&&Math.abs(t.err)<=tolOf(t)?'穿過去了！':early?'很接近，下次晚一點點按':'很接近，下次早一點點按'; S.fbUntil=now+t.iti+500; Voice.say($('#fb').textContent); }
+  if(S.phase==='test')S.nT=S.idx+1;
   S.cur=null; $('#pts').textContent=''; S.nextAt=now+t.iti;
 }
 function press(ts,auto){
@@ -337,7 +338,7 @@ function press(ts,auto){
 }
 function endPhase(){
   if(S.phase==='demo'){ S.phase='between'; $('#fb').textContent=''; message('看懂了嗎？','剛才是電腦示範：螢火蟲在缺口快到的時候起飛，就能穿過去。換你試試看，看準時機點一下畫面。','換我試試',()=>startPhase('practice'),'再看一次示範',()=>startPhase('demo')); return; }
-  if(S.phase==='practice'){ S.phase='between'; $('#fb').textContent=''; message('練習完成！','接下來正式開始，先穿樹枝 '+LV.n+' 題，不會再顯示早或晚多少。','開始正式遊戲',()=>startPhase('test'),'再練習一次',()=>startPhase('practice')); }
+  if(S.phase==='practice'){ S.phase='between'; $('#fb').textContent=''; message('練習完成！','接下來正式開始，先穿樹枝 '+LV.n+' 題。慢慢來，沒穿過也沒關係。','開始正式遊戲',()=>startPhase('test'),'再練習一次',()=>startPhase('practice')); }
   else { S.phase='between'; $('#fb').textContent=''; message('穿過樹枝完成！','第二段：陪螢火蟲一路回家。接下來用手指點畫面上的大按鈕作答，共 6 關。先練習點一下。','開始回家',cogPractice); }
 }
 
@@ -345,18 +346,20 @@ function endPhase(){
 function card(html,say){ const q=$('#q'); q.innerHTML='<div class="qcard">'+html+'</div>'; q.scrollTop=0; const c=q.firstElementChild;
   if(say!==false){ const h=c.querySelector('h2'), n=c.querySelector('p'); Voice.say(say||((h?h.textContent:'')+'。'+(n?n.textContent:''))); } return c; }
 function fb(text,msLen){ $('#fb').textContent=text; S.fbUntil=performance.now()+(msLen||900); clearTimeout(S.fbT); S.fbT=setTimeout(()=>$('#fb').textContent='',msLen||900); }
+/* station timers belong to one run: ignored after leaving or restarting */
+function later(fn,len){ const id=S.sid; setTimeout(()=>{ if(S.sid===id&&S.phase==='cog')fn(); },len); }
 function lock(c){ c.querySelectorAll('button').forEach(b=>b.disabled=true); }
 function homeLoop(now){ if(S.phase!=='cog')return; drawHome(now); S.raf=requestAnimationFrame(homeLoop); }
 function cogPractice(){ $('#stage').classList.add('cog'); S.phase='cog'; S.cogIdx=-1; $('#q').hidden=false; $('#hudPhase').textContent='練習'; $('#hudCount').textContent=''; $('#pts').textContent=''; cancelAnimationFrame(S.raf); S.cogT=performance.now(); S.raf=requestAnimationFrame(homeLoop);
   const c=card(`<h2>練習　請點一下「蘋果」</h2><p class="hint">👆 用手指點一下有蘋果的大按鈕</p><div class="grid3">${[['🍎','蘋果'],['🐟','魚'],['🍞','麵包']].map((i,k)=>`<button class="big item" data-k="${k}"><span class="pic">${i[0]}</span>${i[1]}</button>`).join('')}</div>`,'練習。請點一下蘋果。');
-  c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=b.dataset.k==='0'; b.classList.add(ok?'right':'wrong'); Music.hit(ok?'ok':'miss'); fb(ok?'就是這樣！':'要點蘋果喔'); Voice.say(ok?'就是這樣，很好':'要點蘋果喔');
-    setTimeout(()=>{ if(ok)startCog(); else cogPractice(); },1300); }); }
+  c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=b.dataset.k==='0'; b.classList.add(ok?'right':'wrong'); Music.hit(ok?'ok':'miss'); fb(ok?'就是這樣！':'再試一次，點蘋果'); Voice.say(ok?'就是這樣，很好':'沒關係，再試一次，點蘋果');
+    later(()=>{ if(ok)startCog(); else cogPractice(); },1300); }); }
 function startCog(){ S.phase='cog'; S.cogIdx=-1; S.cog=[]; S.cogT0=performance.now(); $('#q').hidden=false; $('#hudPhase').textContent='第二段 一路回家'; cancelAnimationFrame(S.raf); S.raf=requestAnimationFrame(homeLoop); nextStation(); }
 function nextStation(){ S.cogIdx++; if(S.cogIdx>=STATIONS.length)return finish(); const st=STATIONS[S.cogIdx];
   $('#hudCount').textContent=`第 ${S.cogIdx+1} / ${STATIONS.length} 關`; $('#pts').classList.remove('got'); $('#pts').textContent='+'+st[3]; S.cogT=performance.now(); RUN[st[0]](); }
 function done(got,extra){ const st=STATIONS[S.cogIdx]; S.cog.push(Object.assign({key:st[0],name:st[1],dom:st[2],got,max:st[3],ms:performance.now()-S.cogT},extra||{}));
   addScore(got); if(got>0){ $('#pts').textContent='+'+got; $('#pts').classList.add('got'); Music.hit(got>=st[3]&&st[3]>=4?'big':'ok'); fb(got>=st[3]?'全對！':'答對一些！'); Voice.say(got>=st[3]?'全對，太棒了':'答對一些，很好'); } else { Music.hit('miss'); fb('沒關係，繼續走'); Voice.say('沒關係，我們繼續走'); }
-  setTimeout(nextStation,1100); }
+  later(nextStation,1100); }
 /* recall: pick 5 of 10. Points start at the 3rd correct pick because random picking averages 2.5 correct */
 const NPICK=5, recallPts=hit=>Math.max(0,hit-2);
 function pickItems(title,opts,after){
@@ -370,16 +373,16 @@ const RUN={
   imm(){ const c=card(`<h2>第 1 關　路上要帶回家的五樣</h2><p class="hint">👀 請記住這五樣，到家要想起來</p>
     <div class="grid3">${PLAN.list.map(i=>`<div class="item show"><span class="pic">${i[0]}</span>${i[1]}</div>`).join('')}</div><div class="bar"><i id="b"></i></div>`,false);
     const b=c.querySelector('#b'); requestAnimationFrame(()=>{ b.style.transition='width 12s linear'; b.style.width='100%'; });
-    setTimeout(()=>{ S.cogT=performance.now(); pickItems('第 1 關　剛剛是哪五樣？',PLAN.immOpts,hit=>done(recallPts(hit),{hit})); },12000); Voice.say('第一關。路上要帶回家的五樣：'+PLAN.list.map(i=>i[1]).join('、')+'。請記住。'); },
+    later(()=>{ S.cogT=performance.now(); pickItems('第 1 關　剛剛是哪五樣？',PLAN.immOpts,hit=>done(recallPts(hit),{hit})); },12000); Voice.say('第一關。路上要帶回家的五樣：'+PLAN.list.map(i=>i[1]).join('、')+'。請記住。'); },
   ori(){ const now=new Date(); let got=0;
     const c=card(`<h2>第 2 關　今天是星期幾？</h2><p class="hint">👆 點一個</p><div class="grid2">${DAYS.map((d,k)=>`<button class="big" data-k="${k}">星期${d}</button>`).join('')}</div>`);
     c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=+b.dataset.k===now.getDay(); b.classList.add(ok?'right':'wrong'); if(ok)got++;
-      setTimeout(()=>{ const m=now.getMonth()+1,opts=[m].concat(PLAN.monthShift.map(s=>((m-1+s)%12)+1)),ord=PLAN.monthOrder.map(i=>opts[i]);
+      later(()=>{ const m=now.getMonth()+1,opts=[m].concat(PLAN.monthShift.map(s=>((m-1+s)%12)+1)),ord=PLAN.monthOrder.map(i=>opts[i]);
         const c2=card(`<h2>第 2 關　現在是幾月？</h2><p class="hint">👆 點一個</p><div class="grid2">${ord.map(x=>`<button class="big" data-k="${x}">${x} 月</button>`).join('')}</div>`);
         c2.querySelectorAll('button').forEach(b2=>b2.onclick=()=>{ lock(c2); const ok2=+b2.dataset.k===m; b2.classList.add(ok2?'right':'wrong'); if(ok2)got++; done(got,{day:ok?1:0,month:ok2?1:0}); }); },700); }); },
   calc(){ let got=0,errs=0; const ask=i=>{ if(i===2)return done(got,{errors:errs}); const q=PLAN.change[i];
       const c=card(`<h2>第 3 關　找零錢（${i+1}/2）</h2><p>拿 <b>${q.pay} 元</b> 買了 <b>${q.cost} 元</b> 的東西，<br>老闆要找多少錢？</p><p class="hint">👆 點出正確的金額</p><div class="grid2">${q.opts.map(x=>`<button class="big" data-k="${x}">${x} 元</button>`).join('')}</div>`);
-      c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=+b.dataset.k===q.ans; b.classList.add(ok?'right':'wrong'); if(ok)got+=2; else errs++; setTimeout(()=>ask(i+1),700); }); }; ask(0); },
+      c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=+b.dataset.k===q.ans; b.classList.add(ok?'right':'wrong'); if(ok)got+=2; else errs++; later(()=>ask(i+1),700); }); }; ask(0); },
   clock(){ const {h,m,opts}=PLAN.clock; const c=card(`<h2>第 4 關　哪一個鐘是 ${h} 點 ${String(m).padStart(2,'0')} 分？</h2><p class="hint">👆 點那一個鐘</p><div class="clockgrid">${opts.map((o,k)=>`<button class="big" data-k="${k}">${clockSVG(o[0],o[1])}</button>`).join('')}</div>`);
     c.querySelectorAll('button').forEach(b=>b.onclick=()=>{ lock(c); const ok=opts[+b.dataset.k][2]===1; b.classList.add(ok?'right':'wrong'); done(ok?2:0); }); },
   seq(){ let want=1,err=0; const c=card(`<h2>第 5 關　排隊號碼牌</h2><p class="hint">👆 先點 1，再點 2、3……點到 6</p><div class="seq">${PLAN.seq.map((p,k)=>`<button data-n="${k+1}" style="left:${p[0]}%;top:${p[1]}%">${k+1}</button>`).join('')}</div>`);
@@ -412,14 +415,14 @@ function renderResult(r,j){
   const sec=Math.round((performance.now()-S.t0)/1000);
   $('#scrResult').innerHTML=`
     <h1>本次得分 ${S.score} / ${TIMINGMAX+COGMAX}<span>.</span></h1>
-    <p class="note">${who}・${new Date().toLocaleString('zh-TW')}・全程 ${fmt(sec)}</p>
+    <p class="note">${who}・${new Date().toLocaleString('zh-TW')}</p>
     <div class="panel" style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="note">穿樹枝 平均絕對誤差</div><div style="font-size:28px;font-weight:800;color:var(--glow)">${ms(r.all.ae)}</div><div class="note">有效 ${r.ok} 題・穿過 ${r.passed} / ${r.trials.length}・${S.timingScore} / ${TIMINGMAX} 分</div></div><div><div class="note">回家六關</div><div style="font-size:28px;font-weight:800;color:var(--glow)">${j.total} / ${COGMAX}</div><div class="note">學歷調整後 ${j.adj}・延遲回憶 ${j.recall} / 6</div></div></div>
     <div class="panel"><h3>第一段 穿過樹枝：每題時間誤差（原始數據）</h3>${chart(r)}
       <p class="note">0 為剛好，負值是太早，正值是太晚。黃綠色：無雲；橘色：有雲；紅點：過早按；× ：沒有按。</p></div>
     <div class="panel"><h3>時間誤差摘要</h3><div class="tablewrap"><table>
       <thead><tr><th>條件</th><th class="v">有效題數</th><th class="v">平均絕對誤差</th><th class="v">平均偏差</th><th class="v">標準差</th></tr></thead>
       <tbody>${row('全部',r.all)}${r.speeds.map(s=>row(`缺口 ${s.d/1000} 秒`,s)).join('')}${r.sizes.map(s=>row(`開口${s.label}`,s)).join('')}${row('無雲',r.clear)}${row('有雲',r.fog)}</tbody></table></div>
-      <p class="note" style="margin-top:8px">穿過缺口 ${r.passed} / ${r.trials.length} 題，沒有按 ${r.miss} 題，過早按 ${r.premature} 題，多餘按壓 ${r.extra} 次。摘要只計入有效作答，目前沒有常模。</p></div>
+      <p class="note" style="margin-top:8px">穿過缺口 ${r.passed} / ${r.trials.length} 題，沒有按 ${r.miss} 題，過早按 ${r.premature} 題，多餘按壓 ${r.extra} 次。施測用時 ${fmt(sec)}（供施測者參考，慢不扣分）。摘要只計入有效作答，目前沒有常模。</p></div>
     <div class="panel"><h3>第二段 一路回家：各關得分</h3>${cogBars()}
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px"><span class="pill ${j.lv}">${j.txt}</span><span class="note">學歷調整後 ${j.adj} / ${COGMAX}，延遲回憶 ${j.recall} / 6</span></div>
       <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th>關卡</th><th class="v">得分</th><th class="v">用時</th><th class="v">備註</th></tr></thead>
@@ -430,38 +433,45 @@ function renderResult(r,j){
   show('#scrResult'); $('#btnAgain').onclick=()=>show('#scrIntro'); $('#btnRecs').onclick=records; sendToSheet(sheetRecord(r,j));
   $('#btnCsv').onclick=()=>{ const q=v=>`"${String(v==null?'':v).replace(/"/g,'""')}"`, d=q(new Date().toISOString());
     const rows=[['code','age','edu_low','level','soft_audio','date','part','trial','condition','gap_ms','fog','opening','tolerance_ms','error_ms','passed','status','extra_presses','score','max','ms','errors','hit','cog_total','cog_adjusted','recall','level'].join(',')];
-    r.trials.forEach((t,i)=>rows.push([q(S.code),q(S.age),S.edu,q(LV.name),SOFT?1:0,d,'timing',i+1,'',t.dur,t.fog?1:0,['large','medium','small'][t.size],tolOf(t).toFixed(0),t.err==null?'':t.err.toFixed(1),t.scored?1:0,t.status,t.extra,t.scored?pointsFor(t):0,pointsFor(t),'','','','','','','',''].join(',')));
+    r.trials.forEach((t,i)=>rows.push([q(S.code),q(S.age),S.edu,q(LV.name),SOFT?1:0,d,'timing',i+1,'',t.dur,t.fog?1:0,['large','medium','small'][t.size],tolOf(t).toFixed(0),t.err==null?'':t.err.toFixed(1),t.scored?1:0,t.status,t.extra,t.scored?pointsFor(t):0,pointsFor(t),'','','','','','',''].join(',')));
     S.cog.forEach((c,i)=>rows.push([q(S.code),q(S.age),S.edu,q(LV.name),SOFT?1:0,d,'cognitive',i+1,c.key,'','','','','','','','',c.got,c.max,Math.round(c.ms),c.errors==null?'':c.errors,c.hit==null?'':c.hit,j.total,j.adj,j.recall,j.lv].join(',')));
     const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['﻿'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'})); a.download=`firefly_night_${S.code||'anon'}.csv`; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000); };
 }
 function sheetRecord(r,j){ const now=new Date();
-  return { name:S.code, vname:'螢火蟲夜行 整合版 v2', score:S.score, total:TIMINGMAX+COGMAX, band:j.txt, prob:'', cog_ver:2, ts:now.getTime(), stamp:now.toLocaleString('zh-TW'),
+  return { name:S.code, vname:'螢火蟲夜行 整合版 v2', score:S.score, total:TIMINGMAX+COGMAX, band:j.txt, prob:'', cog_ver:2, sid:S.sid, ts:now.getTime(), stamp:now.toLocaleString('zh-TW'),
     age:S.age, edu_low:S.edu, cog_total:j.total, cog_adjusted:j.adj, recall:j.recall, level:j.lv, timing_score:S.timingScore, timing_max:TIMINGMAX,
     ae_ms:Number.isFinite(r.all.ae)?Math.round(r.all.ae):null, ce_ms:Number.isFinite(r.all.ce)?Math.round(r.all.ce):null, passed:r.passed, valid:r.ok, miss:r.miss, premature:r.premature, extra:r.extra,
     trials:r.trials.map(t=>({dur:t.dur,size:t.size,fog:t.fog?1:0,err:t.err==null?null:Math.round(t.err),status:t.status,passed:t.scored?1:0})),
     cog:S.cog.map(c=>({key:c.key,got:c.got,max:c.max,ms:Math.round(c.ms),errors:c.errors==null?null:c.errors,hit:c.hit==null?null:c.hit})),
     sec:Math.round((performance.now()-S.t0)/1000), ua:navigator.userAgent.slice(0,120) }; }
 async function upload(rec){ let why='';
-  try{ const res=await fetch(SHEET_URL,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(rec)}); const t=await res.text(); let o=null; try{o=JSON.parse(t)}catch(_){}
+  try{ const res=await fetch(SHEET_URL,{method:'POST',headers:{'Content-Type':'text/plain'},keepalive:true,body:JSON.stringify(rec)}); const t=await res.text(); let o=null; try{o=JSON.parse(t)}catch(_){}
     if(o&&o.ok)return {ok:true}; why=o&&o.error?o.error:('HTTP '+res.status+' '+t.slice(0,60)); }
   catch(e){ why=String(e); }
   try{ await fetch(SHEET_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(rec)}); return {ok:true,unconfirmed:true,why}; }
   catch(e){ return {ok:false,why:why+'；'+e}; } }
-function sendToSheet(rec){ const el=$('#sheetStatus'); if(!el)return; el.textContent='正在存入試算表…'; el.style.color='var(--muted)';
+function sendToSheet(rec,sel='#sheetStatus'){ const el=$(sel); if(!el)return; el.textContent='正在存入試算表…'; el.style.color='var(--muted)';
   upload(rec).then(x=>{ if(x.ok&&!x.unconfirmed){ el.textContent='✓ 已存入「腦健康快篩紀錄」試算表'; el.style.color='var(--ok)'; }
     else if(x.ok){ el.textContent='已送出到試算表，但這台裝置無法確認是否寫入（'+x.why+'）。請稍後到試算表核對。'; el.style.color='var(--warn)'; }
-    else { el.innerHTML='存入試算表失敗：'+esc(x.why)+' <button type="button" id="btnRetry" style="padding:4px 12px;margin-left:6px">重試</button>'; el.style.color='var(--bad)'; $('#btnRetry').onclick=()=>sendToSheet(rec); } }); }
+    else { el.innerHTML='存入試算表失敗：'+esc(x.why)+' <button type="button" class="retry" style="padding:4px 12px;margin-left:6px">重試</button>'; el.style.color='var(--bad)'; el.querySelector('.retry').onclick=()=>sendToSheet(rec,sel); } }); }
 function load(){ try{ return JSON.parse(localStorage.getItem('firefly-night-final-rec')||'[]'); }catch(e){ return []; } }
 function save(r,j){ try{ const a=load(); a.unshift({d:new Date().toISOString(),level:LV.name,soft:SOFT?1:0,code:S.code,age:S.age,edu:S.edu,score:S.score,timing:S.timingScore,ae:Math.round(r.all.ae)||null,passed:r.passed,cog:j.total,adj:j.adj,recall:j.recall,lv:j.lv,cv:2}); localStorage.setItem('firefly-night-final-rec',JSON.stringify(a.slice(0,200))); }catch(e){} }
 function records(){ const a=load();
   $('#scrResult').innerHTML=`<h1>過去紀錄<span>.</span></h1><p class="note">只存在這台裝置的瀏覽器裡，共 ${a.length} 筆。</p>
   <div class="panel"><div class="tablewrap"><table><thead><tr><th>日期</th><th>代號</th><th class="v">年齡</th><th>版本</th><th class="v">穿樹枝</th><th class="v">平均誤差</th><th class="v">回家</th><th>判讀</th></tr></thead>
-  <tbody>${a.map(r=>`<tr><td>${r.d.slice(0,10)}</td><td>${esc(r.code||'—')}</td><td class="v">${esc(r.age||'—')}</td><td>${r.level||'—'}${r.soft?'・柔':''}</td><td class="v">${r.passed} 穿過・${r.timing} 分</td><td class="v">${r.ae==null?'—':r.ae+' ms'}</td><td class="v">${r.adj} / ${COGMAX}</td><td><span class="pill ${r.lv}" style="font-size:13px;padding:2px 10px">${r.lv==='ok'?'正常':r.lv==='warn'?'追蹤':'評估'}</span></td></tr>`).join('')||'<tr><td colspan="8">還沒有紀錄</td></tr>'}</tbody></table></div></div>
+  <tbody>${a.map(r=>`<tr><td>${r.d.slice(0,10)}</td><td>${esc(r.code||'—')}</td><td class="v">${esc(r.age||'—')}</td><td>${r.level||'—'}${r.soft?'・柔':''}</td><td class="v">${r.passed} 穿過・${r.timing} 分</td><td class="v">${r.ae==null?'—':r.ae+' ms'}</td><td class="v">${r.lv==='quit'?'—':r.adj+' / '+COGMAX}</td><td><span class="pill ${r.lv==='quit'?'warn':r.lv}" style="font-size:13px;padding:2px 10px">${r.lv==='quit'?'未完成':r.lv==='ok'?'正常':r.lv==='warn'?'追蹤':'評估'}</span></td></tr>`).join('')||'<tr><td colspan="8">還沒有紀錄</td></tr>'}</tbody></table></div></div>
   <div class="btns"><button class="primary" type="button" id="btnHome">回首頁</button>${a.length?'<button type="button" id="btnClr">清除全部紀錄</button>':''}</div>`;
   show('#scrResult'); $('#btnHome').onclick=()=>show('#scrIntro');
   const k=$('#btnClr'); if(k)k.onclick=()=>{ if(k.dataset.c){ try{localStorage.removeItem('firefly-night-final-rec')}catch(e){} records(); } else { k.dataset.c=1; k.textContent='再按一次確認清除'; } };
 }
-function abort(){ Music.stop(); Voice.stop(); cancelAnimationFrame(S.raf); S.phase='idle'; S.cur=null; show('#scrIntro'); }
+/* leaving early: keep finished trials and stations, mark the record unfinished, give no judgement */
+function stopLabel(){ if(S.phase==='cog'&&S.cogIdx>=0)return `第 ${S.cog.length+1} 關 ${STATIONS[S.cog.length][1]}`; if(S.nT>=PLAN.timing.length)return '第二段開始前'; if(S.phase==='test')return `第一段第 ${S.nT+1} 題`; return '示範或練習'; }
+function abort(){ if(S.phase==='idle'||S.phase==='done')return; if(S.cog.length>=STATIONS.length)return finish();
+  const stop=stopLabel(); Music.stop(); Voice.stop(); cancelAnimationFrame(S.raf); S.phase='idle'; S.cur=null; $('#q').hidden=true; if(!S.nT)S.itiExtra=0;
+  const r=analyze(PLAN.timing.slice(0,S.nT)), j=Object.assign(judge(),{adj:null,recall:null,lv:'quit',txt:`未完成（停在${stop}）`}); save(r,j);
+  $('#scrResult').innerHTML=`<h1>今天玩到這裡就很好了<span>.</span></h1><p class="lede">謝謝你！想玩的時候，隨時再來。</p><p class="note" id="sheetStatus"></p><div class="btns"><button class="primary" type="button" id="btnHome">回首頁</button></div>`;
+  $('#btnHome').onclick=()=>{ Voice.stop(); show('#scrIntro'); }; show('#scrResult'); if(!document.hidden)Voice.say('今天玩到這裡就很好了，謝謝你。');
+  sendToSheet(Object.assign(sheetRecord(r,j),{unfinished:1,stop,trials_done:S.nT,stations_done:S.cog.length})); }
 
 /* ---------- events ---------- */
 $('#form').addEventListener('submit',e=>{ e.preventDefault();
@@ -469,7 +479,7 @@ $('#form').addEventListener('submit',e=>{ e.preventDefault();
   const missing=[!code&&'受測代號',!age&&'年齡',edu===''&&'教育程度'].filter(Boolean);
   if(missing.length){ err.textContent='請填寫'+missing.join('、')+'。'; err.style.display='block'; (!code?$('#inCode'):!age?$('#inAge'):$('#inEdu')).focus(); return; }
   err.style.display='none'; S.code=code; S.age=age; S.edu=+edu;
-  PLAN=buildPlan(); TIMINGMAX=PLAN.timing.reduce((s,t)=>s+pointsFor(t),0); S.score=0; S.timingScore=0; S.cog=[]; S.t0=performance.now(); $('#hudScore').textContent='0';
+  PLAN=buildPlan(); TIMINGMAX=PLAN.timing.reduce((s,t)=>s+pointsFor(t),0); S.score=0; S.timingScore=0; S.cog=[]; S.nT=0; S.cogIdx=-1; S.phase='ready'; S.sid=Date.now().toString(36)+Math.random().toString(36).slice(2,6); S.t0=performance.now(); $('#hudScore').textContent='0';
   show('#scrGame'); fit(); Music.start();
   message('先看示範','電腦會先示範一次：看準缺口移動的時機按下去，讓螢火蟲穿過樹枝的缺口。','看示範',()=>startPhase('demo'),'直接開始正式遊戲',()=>startPhase('test')); });
 $('#btnQuit').onclick=abort;
